@@ -1,0 +1,16 @@
+RollerTrack firmware package
+Rukavina Technologies LLC
+
+This package redistributes third-party software:
+
+esptool (esptool.exe, espefuse.exe, espsecure.exe, esp_rfc2217_server.exe)
+  Copyright Fredrik Ahlberg, Angus Gratton, Espressif Systems (Shanghai) CO LTD and contributors.
+  License: GNU General Public License v2.0 or later (licenses/esptool-GPL-2.0.txt).
+  Source code: https://github.com/espressif/esptool/tree/v4.8.1
+
+Archivo font (embedded in RT Firmware Updater.exe)
+  Copyright The Archivo Project Authors.
+  License: SIL Open Font License 1.1 (licenses/Archivo-OFL-1.1.txt).
+
+RollerTrack firmware (RollerTrack-M-HS.bin) and RT Firmware Updater are
+Copyright Rukavina Technologies LLC. All rights reserved.
